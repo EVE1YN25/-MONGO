@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "68a13fdc202c1d8239401bad"
+  },
+  "Nombre": "Emmanuel Sanchez",
+  "Edad": 21,
+  "Carrera": "Medicina"
+},
+{
+  "_id": {
+    "$oid": "68a14017202c1d8239401baf"
+  },
+  "Nombre": "Erick Sanchez",
+  "Edad": 24,
+  "Carrera": "Veterinaria"
+},
+{
+  "_id": {
+    "$oid": "68a14068202c1d8239401bb1"
+  },
+  "Nombre": "Emilia Sanchez",
+  "Edad": 19,
+  "Carrera": "Psicologia",
+  "Semestre": 2
+},
+{
+  "_id": {
+    "$oid": "68a140c9202c1d8239401bb3"
+  },
+  "Nombre": "Dereck Hachi",
+  "Edad": 23,
+  "Carrera": "Derecho",
+  "Semestre": 6
+},
+{
+  "_id": {
+    "$oid": "68a141b0202c1d8239401bb6"
+  },
+  "Nombre": "Danaeh Ruiz",
+  "Edad": 20,
+  "Carrera": "Ingenieria Civil",
+  "Semestre": 3,
+  "Correo": "danaeh.ruiz@institucion.edu"
+},
+{
+  "_id": {
+    "$oid": "68a142ba202c1d8239401bb8"
+  },
+  "Nombre": "Fernanda Sanchez",
+  "Edad": 22,
+  "Carrera": "Educacion Inicial",
+  "Semestre": 4,
+  "Correo": "fernanda.sanchez@institucion.edu"
+}]

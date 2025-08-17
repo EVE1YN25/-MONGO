@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "68a13b7a202c1d8239401b9f"
+  },
+  "Nombre": "Hugo Ramirez",
+  "Materia": "Matematicas",
+  "Experiencia": 10
+},
+{
+  "_id": {
+    "$oid": "68a13bd5202c1d8239401ba1"
+  },
+  "Nombre": "Blanca Tonato",
+  "Materia": "Fisica",
+  "Experiencia": 5
+},
+{
+  "_id": {
+    "$oid": "68a13cc5202c1d8239401ba3"
+  },
+  "Nombre": "Leonardo Labre",
+  "Materia": "Historia",
+  "Experiencia": 6,
+  "Correo": "leonardo.labre@institucion.edu"
+},
+{
+  "_id": {
+    "$oid": "68a13d57202c1d8239401ba5"
+  },
+  "Nombre": "Isis Sanchez",
+  "Materia": "English",
+  "Experiencia": 9,
+  "Correo": "isis.sanchez@institucion.edu"
+},
+{
+  "_id": {
+    "$oid": "68a13e3e202c1d8239401ba8"
+  },
+  "Nombre": "Evelyn Hachi",
+  "Materia": "Psicologia",
+  "Experiencia": 10,
+  "Correo": "evelyn.hachi@institucion.edu",
+  "Jornada": "Matutina"
+},
+{
+  "_id": {
+    "$oid": "68a13e9e202c1d8239401baa"
+  },
+  "Nombre": "Andres Quinatoa",
+  "Materia": "Quimica",
+  "Experiencia": 9,
+  "Correo": "andres.quinatoa@institucion.edu",
+  "Jornada": "Nocturna"
+}]
